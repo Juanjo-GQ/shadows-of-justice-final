@@ -1,0 +1,223 @@
+@startuml ShadowsOfJustice_Clases
+title Diagrama UML de Clases - Shadows of Justice (Arquitectura Multicapa)
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam shadowing false
+
+package "app" #EBF5FB {
+    class Main {
+        + {static} main(args : String[]) : void
+    }
+}
+
+package "view" #FEF9E7 {
+    class ConsolaView {
+        - juegoService : JuegoService
+        - scanner : Scanner
+        + ConsolaView(juegoService : JuegoService)
+        + iniciar() : void
+        - iniciarNuevaPartidaFlujo() : void
+        - continuarPartidaFlujo() : void
+        - ejecutarBucleNivelesInfinitos(partida : Partida) : void
+        - mostrarTablaRecordsFlujo() : void
+        - buscarRecordsFlujo() : void
+        - leerEnteroEnRango(mensaje : String, minimo : int, maximo : int) : int
+        - leerTextoNoVacio(mensaje : String) : String
+    }
+}
+
+package "service" #EAFAF1 {
+    class JuegoService {
+        - partidaRepository : PartidaRepository
+        - recordRepository : RecordRepository
+        - combateService : CombateService
+        + inicializarDatosBase() : void
+        + obtenerCatalogoHeroes() : List<Superheroe>
+        + iniciarNuevaPartida(nombreJugador : String, indiceHeroe : int) : Partida
+        + generarVillanoParaNivel(nivel : int) : Villano
+        + procesarVictoriaNivel(partida : Partida, villano : Villano) : boolean
+        + aplicarMejoraHeroe(partida : Partida, opcionMejora : int) : String
+        + guardarPartida(partida : Partida) : void
+        + cargarPartidaGuardada() : Partida
+        + existePartidaGuardada() : boolean
+        + finalizarYRegistrarRecord(partida : Partida) : RegistroRecord
+        + obtenerTopRecords() : List<RegistroRecord>
+        + buscarRecordsPorJugador(nombreJugador : String) : List<RegistroRecord>
+        + generarResumenPartida(partida : Partida) : String
+    }
+
+    class CombateService {
+        - random : Random
+        + CombateService()
+        + CombateService(random : Random)
+        + ejecutarAccionHeroe(heroe : Superheroe, villano : Villano, opcionAccion : int) : String
+        + ejecutarHabilidadHeroe(heroe : Superheroe, habilidad : Habilidad) : String
+        + ejecutarTurnoVillano(villano : Villano, heroe : Superheroe) : String
+        + finalizarTurno(heroe : Superheroe) : void
+    }
+}
+
+package "repository" #F5EEF8 {
+    class PartidaRepository {
+        - rutaArchivo : String
+        + guardarPartida(partida : Partida) : void
+        + cargarPartida() : Partida
+        + existePartidaGuardada() : boolean
+        + eliminarPartidaGuardada() : boolean
+    }
+
+    class RecordRepository {
+        - rutaArchivo : String
+        + inicializarDatosDePruebaSiNoExiste() : void
+        + guardarRecord(record : RegistroRecord) : void
+        + obtenerTodosOrdenados() : List<RegistroRecord>
+        + buscarPorJugador(nombreJugador : String) : List<RegistroRecord>
+        + eliminarTodosLosRecords() : boolean
+    }
+}
+
+package "model" #FDEDEC {
+    abstract class Personaje {
+        # nombre : String
+        # fuerza : int
+        # velocidad : int
+        # vidaActual : int
+        # vidaMaxima : int
+        # suerte : int
+        # defendiendo : boolean
+        # esquivando : boolean
+        + activarDefensa() : void
+        + activarPosturaEsquivo() : void
+        + intentarEsquivar(random : Random) : boolean
+        + recibirDanio(danioBase : int) : int
+        + recuperarVida(cantidad : int) : int
+        + recuperarBasico() : int
+        + estaVivo() : boolean
+        + obtenerSuerteEfectiva() : int
+        + {abstract} atacar(oponente : Personaje, random : Random) : int
+        + {abstract} ataqueEspecial(oponente : Personaje, random : Random) : int
+        + {abstract} obtenerTipo() : String
+    }
+
+    class Superheroe {
+        - nivel : int
+        - rango : Rango
+        - usosCuracion : int
+        - usosAumentoFuerza : int
+        - usosAumentoSuerte : int
+        - turnosFuerzaAumentada : int
+        - turnosSuerteAumentada : int
+        - enfriamientoEspecial : int
+        - mejorasAplicadas : int
+        - ultimoGolpeCritico : boolean
+        + obtenerFuerzaEfectiva() : int
+        + atacar(oponente : Personaje, random : Random) : int
+        + atacar(oponente : Personaje, multiplicadorPoder : int, random : Random) : int
+        + ataqueEspecial(oponente : Personaje, random : Random) : int
+        + usarHabilidadCuracion() : int
+        + usarHabilidadAumentoFuerza() : void
+        + usarHabilidadAumentoSuerte() : void
+        + avanzarTurnoEfectos() : void
+        + subirNivel() : boolean
+        + aplicarMejora(opcionMejora : int) : String
+        + obtenerTipo() : String
+    }
+
+    class Villano {
+        - nivelAmenaza : int
+        - esJefe : boolean
+        - ultimoBonoTrampa : int
+        - curacionesRestantes : int
+        + atacar(oponente : Personaje, random : Random) : int
+        + atacar(oponente : Personaje, multiplicadorPoder : int, random : Random) : int
+        + ataqueEspecial(oponente : Personaje, random : Random) : int
+        + decidirAccionPorContexto(random : Random) : int
+        + usarCuracionVillano() : int
+        + obtenerTipo() : String
+    }
+
+    enum Rango {
+        BRONCE
+        PLATA
+        ORO
+        PLATINO
+        DIAMANTE
+        LEYENDA
+        - nombreVisible : String
+        - nivelMinimo : int
+        - bonoFuerza : int
+        - bonoVida : int
+        - bonoSuerte : int
+        + {static} obtenerPorNivel(nivel : int) : Rango
+        + obtenerSiguienteRango() : Rango
+        + {static} desdeTexto(texto : String) : Rango
+    }
+
+    enum Habilidad {
+        CURACION
+        AUMENTO_FUERZA
+        AUMENTO_SUERTE
+        - nombre : String
+        - descripcion : String
+        + getNombre() : String
+        + getDescripcion() : String
+    }
+
+    class Partida {
+        - nombreJugador : String
+        - heroe : Superheroe
+        - nivelActual : int
+        - enemigosDerrotados : int
+        - puntaje : int
+        - tiempoAcumuladoSegundos : long
+        - fechaGuardado : String
+        - activa : boolean
+        + iniciarCronometro() : void
+        + actualizarTiempoAcumulado() : void
+        + obtenerTiempoTotalSegundos() : long
+        + obtenerTiempoFormateado() : String
+        + registrarVictoriaEnemigo(puntosGanados : int) : void
+    }
+
+    class RegistroRecord {
+        - nombreJugador : String
+        - nombreHeroe : String
+        - nivelAlcanzado : int
+        - rangoAlcanzado : String
+        - puntaje : int
+        - tiempoSegundos : long
+        - fecha : String
+        + aLineaCsv() : String
+        + {static} desdeLineaCsv(linea : String) : RegistroRecord
+        + compareTo(otro : RegistroRecord) : int
+    }
+
+    class DatosInvalidosException <<exception>> {
+        + DatosInvalidosException(mensaje : String)
+    }
+}
+
+' Relaciones de herencia
+Personaje <|-- Superheroe
+Personaje <|-- Villano
+
+' Relaciones entre capas y dominio
+Main ..> ConsolaView : inicia
+Main ..> JuegoService : crea
+ConsolaView "1" --> "1" JuegoService : usa
+JuegoService "1" --> "1" CombateService : coordina
+JuegoService "1" --> "1" PartidaRepository : persiste
+JuegoService "1" --> "1" RecordRepository : gestiona
+JuegoService ..> Partida : administra
+JuegoService ..> Villano : genera 1..*
+JuegoService ..> RegistroRecord : crea
+CombateService ..> Superheroe : opera
+CombateService ..> Villano : opera
+CombateService ..> Habilidad : aplica
+Partida "1" *-- "1" Superheroe : contiene
+Superheroe "1" --> "1" Rango : posee
+PartidaRepository ..> Partida : guarda/carga 0..1
+RecordRepository "1" o-- "0..*" RegistroRecord : almacena
+JuegoService ..> DatosInvalidosException : lanza
+CombateService ..> DatosInvalidosException : lanza
+@enduml

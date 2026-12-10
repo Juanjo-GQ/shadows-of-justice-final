@@ -1,0 +1,93 @@
+<mxfile host="app.diagrams.net" modified="2026-12-09T23:30:00.000Z" agent="ShadowsOfJustice" version="24.0.0" type="device">
+  <diagram id="uml-clases-soj" name="Diagrama de Clases - Shadows of Justice">
+    <mxGraphModel dx="1900" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pkg_app" value="Capa: app" style="shape=folder;fontStyle=1;tabWidth=100;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;fillColor=#EBF5FB;strokeColor=#2E86C1;verticalAlign=top;align=left;" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="260" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_main" value="Main&#xa;---&#xa;+ main(args: String[]): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#2E86C1;" vertex="1" parent="pkg_app">
+          <mxGeometry x="20" y="40" width="220" height="75" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pkg_view" value="Capa: view" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;fillColor=#FEF9E7;strokeColor=#B7950B;verticalAlign=top;align=left;" vertex="1" parent="1">
+          <mxGeometry x="340" y="30" width="380" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_view" value="ConsolaView&#xa;---&#xa;- juegoService: JuegoService&#xa;- scanner: Scanner&#xa;---&#xa;+ iniciar(): void&#xa;- iniciarNuevaPartidaFlujo(): void&#xa;- continuarPartidaFlujo(): void&#xa;- ejecutarBucleNivelesInfinitos(p: Partida): void&#xa;- mostrarTablaRecordsFlujo(): void&#xa;- buscarRecordsFlujo(): void&#xa;- leerEnteroEnRango(msg, min, max): int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#B7950B;" vertex="1" parent="pkg_view">
+          <mxGeometry x="20" y="38" width="340" height="175" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pkg_service" value="Capa: service" style="shape=folder;fontStyle=1;tabWidth=120;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;fillColor=#EAFAF1;strokeColor=#1E8449;verticalAlign=top;align=left;" vertex="1" parent="1">
+          <mxGeometry x="770" y="30" width="980" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_juego_srv" value="JuegoService&#xa;---&#xa;- partidaRepository: PartidaRepository&#xa;- recordRepository: RecordRepository&#xa;- combateService: CombateService&#xa;---&#xa;+ iniciarNuevaPartida(jugador, idx): Partida&#xa;+ generarVillanoParaNivel(nivel: int): Villano&#xa;+ procesarVictoriaNivel(p, v): boolean&#xa;+ aplicarMejoraHeroe(p, op): String&#xa;+ guardarPartida(p: Partida): void&#xa;+ cargarPartidaGuardada(): Partida&#xa;+ finalizarYRegistrarRecord(p): RegistroRecord&#xa;+ obtenerTopRecords(): List&lt;RegistroRecord&gt;&#xa;+ buscarRecordsPorJugador(nombre): List" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#1E8449;" vertex="1" parent="pkg_service">
+          <mxGeometry x="20" y="38" width="460" height="205" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_combate_srv" value="CombateService&#xa;---&#xa;- random: Random&#xa;---&#xa;+ ejecutarAccionHeroe(h, v, op): String&#xa;+ ejecutarHabilidadHeroe(h, hab): String&#xa;+ ejecutarTurnoVillano(v, h): String&#xa;+ finalizarTurno(h: Superheroe): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#1E8449;" vertex="1" parent="pkg_service">
+          <mxGeometry x="510" y="38" width="440" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pkg_repo" value="Capa: repository" style="shape=folder;fontStyle=1;tabWidth=140;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;fillColor=#F5EEF8;strokeColor=#7D3C98;verticalAlign=top;align=left;" vertex="1" parent="1">
+          <mxGeometry x="30" y="330" width="690" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_partida_repo" value="PartidaRepository&#xa;---&#xa;- rutaArchivo: String&#xa;---&#xa;+ guardarPartida(partida: Partida): void&#xa;+ cargarPartida(): Partida&#xa;+ existePartidaGuardada(): boolean&#xa;+ eliminarPartidaGuardada(): boolean" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#7D3C98;" vertex="1" parent="pkg_repo">
+          <mxGeometry x="20" y="40" width="310" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_record_repo" value="RecordRepository&#xa;---&#xa;- rutaArchivo: String&#xa;---&#xa;+ inicializarDatosDePruebaSiNoExiste(): void&#xa;+ guardarRecord(record: RegistroRecord): void&#xa;+ obtenerTodosOrdenados(): List&lt;RegistroRecord&gt;&#xa;+ buscarPorJugador(nombre): List&lt;RegistroRecord&gt;&#xa;+ eliminarTodosLosRecords(): boolean" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#7D3C98;" vertex="1" parent="pkg_repo">
+          <mxGeometry x="355" y="40" width="315" height="155" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pkg_model" value="Capa: model" style="shape=folder;fontStyle=1;tabWidth=120;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;fillColor=#FDEDEC;strokeColor=#C0392B;verticalAlign=top;align=left;" vertex="1" parent="1">
+          <mxGeometry x="30" y="590" width="1720" height="620" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_personaje" value="&lt;&lt;abstract&gt;&gt;&#xa;Personaje&#xa;---&#xa;# nombre: String&#xa;# fuerza: int&#xa;# velocidad: int&#xa;# vidaActual: int&#xa;# vidaMaxima: int&#xa;# suerte: int&#xa;# defendiendo: boolean&#xa;# esquivando: boolean&#xa;---&#xa;+ activarDefensa(): void&#xa;+ activarPosturaEsquivo(): void&#xa;+ intentarEsquivar(r: Random): boolean&#xa;+ recibirDanio(danioBase: int): int&#xa;+ recuperarVida(cantidad: int): int&#xa;+ estaVivo(): boolean&#xa;+ {abstract} atacar(op, r): int&#xa;+ {abstract} ataqueEspecial(op, r): int&#xa;+ {abstract} obtenerTipo(): String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#C0392B;" vertex="1" parent="pkg_model">
+          <mxGeometry x="250" y="38" width="320" height="275" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_heroe" value="Superheroe&#xa;---&#xa;- nivel: int&#xa;- rango: Rango&#xa;- usosCuracion: int&#xa;- usosAumentoFuerza: int&#xa;- usosAumentoSuerte: int&#xa;- turnosFuerzaAumentada: int&#xa;- turnosSuerteAumentada: int&#xa;- enfriamientoEspecial: int&#xa;- mejorasAplicadas: int&#xa;---&#xa;+ atacar(op, r): int&#xa;+ atacar(op, mult, r): int&#xa;+ ataqueEspecial(op, r): int&#xa;+ usarHabilidadCuracion(): int&#xa;+ usarHabilidadAumentoFuerza(): void&#xa;+ usarHabilidadAumentoSuerte(): void&#xa;+ subirNivel(): boolean&#xa;+ aplicarMejora(op: int): String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#C0392B;" vertex="1" parent="pkg_model">
+          <mxGeometry x="30" y="350" width="350" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_villano" value="Villano&#xa;---&#xa;- nivelAmenaza: int&#xa;- esJefe: boolean&#xa;- ultimoBonoTrampa: int&#xa;- curacionesRestantes: int&#xa;---&#xa;+ atacar(op, r): int&#xa;+ atacar(op, mult, r): int&#xa;+ ataqueEspecial(op, r): int&#xa;+ decidirAccionPorContexto(r): int&#xa;+ usarCuracionVillano(): int&#xa;+ obtenerTipo(): String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#C0392B;" vertex="1" parent="pkg_model">
+          <mxGeometry x="430" y="350" width="330" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_rango" value="&lt;&lt;enumeration&gt;&gt;&#xa;Rango&#xa;---&#xa;BRONCE, PLATA, ORO,&#xa;PLATINO, DIAMANTE, LEYENDA&#xa;---&#xa;- nombreVisible: String&#xa;- nivelMinimo: int&#xa;- bonoFuerza: int&#xa;- bonoVida: int&#xa;- bonoSuerte: int&#xa;---&#xa;+ obtenerPorNivel(nivel): Rango&#xa;+ obtenerSiguienteRango(): Rango" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#C0392B;" vertex="1" parent="pkg_model">
+          <mxGeometry x="810" y="350" width="270" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_habilidad" value="&lt;&lt;enumeration&gt;&gt;&#xa;Habilidad&#xa;---&#xa;CURACION&#xa;AUMENTO_FUERZA&#xa;AUMENTO_SUERTE&#xa;---&#xa;- nombre: String&#xa;- descripcion: String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#C0392B;" vertex="1" parent="pkg_model">
+          <mxGeometry x="1120" y="350" width="230" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_partida" value="Partida&#xa;---&#xa;- nombreJugador: String&#xa;- heroe: Superheroe&#xa;- nivelActual: int&#xa;- enemigosDerrotados: int&#xa;- puntaje: int&#xa;- tiempoAcumuladoSegundos: long&#xa;- activa: boolean&#xa;---&#xa;+ iniciarCronometro(): void&#xa;+ actualizarTiempoAcumulado(): void&#xa;+ obtenerTiempoFormateado(): String&#xa;+ registrarVictoriaEnemigo(pts): void" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#C0392B;" vertex="1" parent="pkg_model">
+          <mxGeometry x="810" y="38" width="320" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_record" value="RegistroRecord&#xa;---&#xa;- nombreJugador: String&#xa;- nombreHeroe: String&#xa;- nivelAlcanzado: int&#xa;- rangoAlcanzado: String&#xa;- puntaje: int&#xa;- tiempoSegundos: long&#xa;- fecha: String&#xa;---&#xa;+ aLineaCsv(): String&#xa;+ desdeLineaCsv(linea): RegistroRecord&#xa;+ compareTo(otro): int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#C0392B;" vertex="1" parent="pkg_model">
+          <mxGeometry x="1170" y="38" width="300" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_ex" value="&lt;&lt;exception&gt;&gt;&#xa;DatosInvalidosException&#xa;---&#xa;+ DatosInvalidosException(msg: String)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fillColor=#FFFFFF;strokeColor=#C0392B;" vertex="1" parent="pkg_model">
+          <mxGeometry x="1390" y="350" width="290" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_herencia_heroe" style="endArrow=block;endFill=0;strokeColor=#C0392B;strokeWidth=2;" edge="1" parent="pkg_model" source="cls_heroe" target="cls_personaje">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_herencia_villano" style="endArrow=block;endFill=0;strokeColor=#C0392B;strokeWidth=2;" edge="1" parent="pkg_model" source="cls_villano" target="cls_personaje">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_main_view" value="inicia" style="endArrow=open;dashed=1;strokeColor=#2E86C1;" edge="1" parent="1" source="cls_main" target="cls_view">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_view_service" value="1..1" style="endArrow=open;strokeColor=#B7950B;" edge="1" parent="1" source="cls_view" target="cls_juego_srv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_srv_combate" value="coordina" style="endArrow=open;strokeColor=#1E8449;" edge="1" parent="1" source="cls_juego_srv" target="cls_combate_srv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_srv_prepo" value="persiste" style="endArrow=open;strokeColor=#7D3C98;" edge="1" parent="1" source="cls_juego_srv" target="cls_partida_repo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_srv_rrepo" value="gestiona" style="endArrow=open;strokeColor=#7D3C98;" edge="1" parent="1" source="cls_juego_srv" target="cls_record_repo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
