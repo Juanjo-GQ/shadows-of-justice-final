@@ -1,0 +1,24 @@
+﻿========================================================
+   EJECUCIÓN DE PRUEBAS - SHADOWS OF JUSTICE (JAVA 21)  
+========================================================
+
+[APROBADO] CP-01 - Flujo principal: iniciar partida, combatir, subir nivel y aplicar mejora
+           Detalle: Nivel actual=2, Puntaje=210, Mejora=+6 Fuerza base (Fuerza actual: 20)
+[APROBADO] CP-02 - Entrada inválida: nombre vacío y código de héroe fuera de rango
+           Detalle: Excepción controlada correctamente -> El nombre del jugador no puede estar vacío.
+[APROBADO] CP-03 - Valor en límite permitido: tope vidaMaxima y ascenso exacto en nivel 3 a Plata
+           Detalle: HP recuperado en límite=5, VidaMax tras Plata=150, Rango en nivel 3=Plata
+[APROBADO] CP-04 - Operación no permitida: habilidad con 0 usos y cargar partida inexistente
+           Detalle: Regla de negocio aplicada -> No te quedan usos de la habilidad Aumento de Fuerza.
+[APROBADO] CP-05 - Búsqueda de información inexistente en récords locales
+           Detalle: Resultados encontrados=0 (lista vacía controlada)
+[APROBADO] CP-06 - Persistencia (guardar/cargar tiempo, nivel y rango) y escalado a Jefe Nivel 5
+           Detalle: Cargado Nv.5 (03:05), Jefe Nv.5=[JEFE] Thanos HP=235
+[APROBADO] CP-07 - Registro de récord local y ordenamiento descendente por puntaje
+           Detalle: Top #1=CampeonPrueba con 4500 pts
+[APROBADO] CP-08 - Habilidades tácticas (Fuerza x2, Suerte +30%, Curación) y Defensa 50%
+           Detalle: FuerzaEfectiva=28, SuerteEfectiva=50%, DañoConDefensa=20, Curado=20
+
+========================================================
+  RESUMEN DE PRUEBAS: 8 APROBADAS | 0 FALLIDAS
+========================================================

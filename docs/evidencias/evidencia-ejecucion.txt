@@ -1,0 +1,362 @@
+﻿
+========================================================
+             SHADOWS OF JUSTICE - EDICIÓN INFINITA      
+       Batalla de Superhéroes vs Villanos por Niveles   
+========================================================
+
+--------------------------------------------------------
+                      MENÚ PRINCIPAL                    
+--------------------------------------------------------
+ 1. Iniciar nueva partida (Niveles Infinitos)
+ 2. Continuar partida guardada [Sin guardado]
+ 3. Ver Top de récords locales
+ 4. Buscar récords por jugador
+ 5. Ver guía de rangos y habilidades
+ 6. Salir
+--------------------------------------------------------
+Selecciona una opción (1-6): [Formato inválido] Debes ingresar un número entero válido.
+Selecciona una opción (1-6): 
+========================================================
+             GUÍA DE RANGOS Y HABILIDADES               
+========================================================
+ Sistema de Rangos (bonos automáticos al ascender):
+  - Bronce    (Nivel  1+): + 0 Fuerza | +  0 Vida | + 0% Suerte
+  - Plata     (Nivel  3+): + 4 Fuerza | + 20 Vida | + 5% Suerte
+  - Oro       (Nivel  6+): + 8 Fuerza | + 40 Vida | +10% Suerte
+  - Platino   (Nivel 10+): +14 Fuerza | + 70 Vida | +15% Suerte
+  - Diamante  (Nivel 15+): +22 Fuerza | +110 Vida | +20% Suerte
+  - Leyenda   (Nivel 22+): +35 Fuerza | +160 Vida | +25% Suerte
+
+ Habilidades Tácticas:
+  - Curación Avanzada: Recupera el 40% de la vida máxima de forma inmediata.
+  - Aumento de Fuerza: Duplica tu fuerza de ataque durante 3 turnos.
+  - Aumento de Suerte: Aumenta +30% tu suerte (críticos y esquivo) durante 3 turnos.
+
+ Niveles Infinitos:
+  - Cada nivel genera un villano más fuerte y veloz.
+  - Cada 5 niveles aparece un [JEFE] con bonificación de puntaje.
+  - Al vencer cada nivel puedes elegir una mejora permanente.
+========================================================
+
+--------------------------------------------------------
+                      MENÚ PRINCIPAL                    
+--------------------------------------------------------
+ 1. Iniciar nueva partida (Niveles Infinitos)
+ 2. Continuar partida guardada [Sin guardado]
+ 3. Ver Top de récords locales
+ 4. Buscar récords por jugador
+ 5. Ver guía de rangos y habilidades
+ 6. Salir
+--------------------------------------------------------
+Selecciona una opción (1-6): 
+========================================================
+                TOP DE RÉCORDS LOCALES                  
+========================================================
+ #   Jugador          Héroe         Nv.   Rango     Puntos  Tiempo  
+--------------------------------------------------------
+ 1   Juan Jose        Spiderman     6     Oro       1480    05:15   
+ 2   Juan Sebastian   Thor          4     Plata     920     03:30   
+ 3   Cristian Samuel  Iron Man      3     Plata     640     02:45   
+========================================================
+
+--------------------------------------------------------
+                      MENÚ PRINCIPAL                    
+--------------------------------------------------------
+ 1. Iniciar nueva partida (Niveles Infinitos)
+ 2. Continuar partida guardada [Sin guardado]
+ 3. Ver Top de récords locales
+ 4. Buscar récords por jugador
+ 5. Ver guía de rangos y habilidades
+ 6. Salir
+--------------------------------------------------------
+Selecciona una opción (1-6): 
+Ingresa el nombre del jugador a buscar: 
+--------------------------------------------------------
+  RESULTADOS DE BÚSQUEDA PARA: "JugadorNoExiste"
+--------------------------------------------------------
+ No se encontraron récords registrados para el jugador "JugadorNoExiste".
+
+--------------------------------------------------------
+                      MENÚ PRINCIPAL                    
+--------------------------------------------------------
+ 1. Iniciar nueva partida (Niveles Infinitos)
+ 2. Continuar partida guardada [Sin guardado]
+ 3. Ver Top de récords locales
+ 4. Buscar récords por jugador
+ 5. Ver guía de rangos y habilidades
+ 6. Salir
+--------------------------------------------------------
+Selecciona una opción (1-6): 
+--------------------------------------------------------
+                 CONFIGURAR NUEVA PARTIDA               
+--------------------------------------------------------
+Ingresa tu nombre de jugador (2-25 caracteres): 
+Elige tu Superhéroe:
+ 1. Spiderman      | HP: 110 | Fuerza: 14 | Vel: 45 | Suerte: 20%
+ 2. Thor           | HP: 130 | Fuerza: 18 | Vel: 30 | Suerte: 12%
+ 3. Iron Man       | HP: 115 | Fuerza: 16 | Vel: 38 | Suerte: 22%
+ 4. Black Panther  | HP: 105 | Fuerza: 15 | Vel: 50 | Suerte: 25%
+Selecciona un héroe (1-4): 
+¡Partida iniciada con Spiderman! ¡Mucha suerte, Juan Jose!
+
+========================================================
+  NIVEL 1 - ENEMIGO ENCONTRADO: Venom
+========================================================
+
+--------------------------------------------------------
+ Nivel: 1 | Rango: Bronce | Puntaje: 0 | Tiempo: 00:00
+--------------------------------------------------------
+ HÉROE  : Spiderman [############] 110/110 HP
+          Fuerza: 14 | Vel: 45 | Suerte: 20%
+ ENEMIGO: Venom [############] 97/97 HP
+          Tipo: Villano | Fuerza: 12 | Vel: 22
+--------------------------------------------------------
+ Acciones de combate:
+  1. Golpe básico
+  2. Golpe potenciado (x2 daño, 75%+ precisión)
+  3. Defender (reduce 50% próximo daño)
+  4. Esquivar (aumenta probabilidad de evadir el próximo ataque)
+  5. Ataque Especial [LISTO]
+  6. Curación básica (+15 HP)
+  7. Usar Habilidad (Curación:2 | Fuerza:2 | Suerte:2)
+  8. Guardar y pausar partida
+  9. Retirarse y registrar récord actual
+Elige tu acción (1-9): 
+--------------------------------------------------------
+                 HABILIDADES TÁCTICAS                   
+--------------------------------------------------------
+ 1. Curación Avanzada (Usos: 2) - Recupera el 40% de la vida máxima de forma inmediata.
+ 2. Aumento de Fuerza (Usos: 2) - Duplica tu fuerza de ataque durante 3 turnos.
+ 3. Aumento de Suerte (Usos: 2) - Aumenta +30% tu suerte (críticos y esquivo) durante 3 turnos.
+ 4. Volver al menú de combate
+Selecciona una habilidad (1-4): 
+>> Spiderman activa AUMENTO DE FUERZA: su ataque se duplica (28 de fuerza) durante 3 turnos.
+>> Venom ejecuta un ataque contra Spiderman [¡Hizo trampa +2!] causando 14 de daño.
+
+--------------------------------------------------------
+ Nivel: 1 | Rango: Bronce | Puntaje: 0 | Tiempo: 00:00
+--------------------------------------------------------
+ HÉROE  : Spiderman [##########--] 96/110 HP
+          Fuerza: 28 | Vel: 45 | Suerte: 20% [FUERZA x2: 2t]
+ ENEMIGO: Venom [############] 97/97 HP
+          Tipo: Villano | Fuerza: 12 | Vel: 22
+--------------------------------------------------------
+ Acciones de combate:
+  1. Golpe básico
+  2. Golpe potenciado (x2 daño, 75%+ precisión)
+  3. Defender (reduce 50% próximo daño)
+  4. Esquivar (aumenta probabilidad de evadir el próximo ataque)
+  5. Ataque Especial [LISTO]
+  6. Curación básica (+15 HP)
+  7. Usar Habilidad (Curación:2 | Fuerza:1 | Suerte:2)
+  8. Guardar y pausar partida
+  9. Retirarse y registrar récord actual
+Elige tu acción (1-9): 
+--------------------------------------------------------
+                 HABILIDADES TÁCTICAS                   
+--------------------------------------------------------
+ 1. Curación Avanzada (Usos: 2) - Recupera el 40% de la vida máxima de forma inmediata.
+ 2. Aumento de Fuerza (Usos: 1) - Duplica tu fuerza de ataque durante 3 turnos.
+ 3. Aumento de Suerte (Usos: 2) - Aumenta +30% tu suerte (críticos y esquivo) durante 3 turnos.
+ 4. Volver al menú de combate
+Selecciona una habilidad (1-4): 
+>> Spiderman activa AUMENTO DE SUERTE: su suerte sube a 50% durante 3 turnos.
+>> Venom ejecuta un GOLPE POTENCIADO contra Spiderman [¡Hizo trampa +4!] causando 28 de daño.
+
+--------------------------------------------------------
+ Nivel: 1 | Rango: Bronce | Puntaje: 0 | Tiempo: 00:00
+--------------------------------------------------------
+ HÉROE  : Spiderman [#######-----] 68/110 HP
+          Fuerza: 28 | Vel: 45 | Suerte: 50% [FUERZA x2: 1t] [SUERTE +30%: 2t]
+ ENEMIGO: Venom [############] 97/97 HP
+          Tipo: Villano | Fuerza: 12 | Vel: 22
+--------------------------------------------------------
+ Acciones de combate:
+  1. Golpe básico
+  2. Golpe potenciado (x2 daño, 75%+ precisión)
+  3. Defender (reduce 50% próximo daño)
+  4. Esquivar (aumenta probabilidad de evadir el próximo ataque)
+  5. Ataque Especial [LISTO]
+  6. Curación básica (+15 HP)
+  7. Usar Habilidad (Curación:2 | Fuerza:1 | Suerte:1)
+  8. Guardar y pausar partida
+  9. Retirarse y registrar récord actual
+Elige tu acción (1-9): 
+>> Spiderman conecta un ATAQUE ESPECIAL contra Venom [¡GOLPE CRÍTICO!] infligiendo 68 de daño.
+>> Venom intenta atacar, ¡pero Spiderman ESQUIVÓ el golpe sin recibir daño!
+
+--------------------------------------------------------
+ Nivel: 1 | Rango: Bronce | Puntaje: 0 | Tiempo: 00:00
+--------------------------------------------------------
+ HÉROE  : Spiderman [#######-----] 68/110 HP
+          Fuerza: 14 | Vel: 45 | Suerte: 50% [SUERTE +30%: 1t]
+ ENEMIGO: Venom [####--------] 29/97 HP
+          Tipo: Villano | Fuerza: 12 | Vel: 22
+--------------------------------------------------------
+ Acciones de combate:
+  1. Golpe básico
+  2. Golpe potenciado (x2 daño, 75%+ precisión)
+  3. Defender (reduce 50% próximo daño)
+  4. Esquivar (aumenta probabilidad de evadir el próximo ataque)
+  5. Ataque Especial [Enfriamiento: 2t]
+  6. Curación básica (+15 HP)
+  7. Usar Habilidad (Curación:2 | Fuerza:1 | Suerte:1)
+  8. Guardar y pausar partida
+  9. Retirarse y registrar récord actual
+Elige tu acción (1-9): 
+>> Spiderman adopta postura de DEFENSA (próximo daño reducido a la mitad).
+>> Venom se prepara para ESQUIVAR tu siguiente ataque.
+
+--------------------------------------------------------
+ Nivel: 1 | Rango: Bronce | Puntaje: 0 | Tiempo: 00:00
+--------------------------------------------------------
+ HÉROE  : Spiderman [#######-----] 68/110 HP
+          Fuerza: 14 | Vel: 45 | Suerte: 20%
+ ENEMIGO: Venom [####--------] 29/97 HP
+          Tipo: Villano | Fuerza: 12 | Vel: 22
+--------------------------------------------------------
+ Acciones de combate:
+  1. Golpe básico
+  2. Golpe potenciado (x2 daño, 75%+ precisión)
+  3. Defender (reduce 50% próximo daño)
+  4. Esquivar (aumenta probabilidad de evadir el próximo ataque)
+  5. Ataque Especial [Enfriamiento: 1t]
+  6. Curación básica (+15 HP)
+  7. Usar Habilidad (Curación:2 | Fuerza:1 | Suerte:1)
+  8. Guardar y pausar partida
+  9. Retirarse y registrar récord actual
+Elige tu acción (1-9): 
+>> Spiderman se prepara para ESQUIVAR el próximo ataque enemigo.
+>> Venom se prepara para ESQUIVAR tu siguiente ataque.
+
+--------------------------------------------------------
+ Nivel: 1 | Rango: Bronce | Puntaje: 0 | Tiempo: 00:00
+--------------------------------------------------------
+ HÉROE  : Spiderman [#######-----] 68/110 HP
+          Fuerza: 14 | Vel: 45 | Suerte: 20%
+ ENEMIGO: Venom [####--------] 29/97 HP
+          Tipo: Villano | Fuerza: 12 | Vel: 22
+--------------------------------------------------------
+ Acciones de combate:
+  1. Golpe básico
+  2. Golpe potenciado (x2 daño, 75%+ precisión)
+  3. Defender (reduce 50% próximo daño)
+  4. Esquivar (aumenta probabilidad de evadir el próximo ataque)
+  5. Ataque Especial [LISTO]
+  6. Curación básica (+15 HP)
+  7. Usar Habilidad (Curación:2 | Fuerza:1 | Suerte:1)
+  8. Guardar y pausar partida
+  9. Retirarse y registrar récord actual
+Elige tu acción (1-9): 
+>> Spiderman conecta un golpe básico contra Venom [¡GOLPE CRÍTICO!] infligiendo 21 de daño.
+>> Venom ejecuta un ATAQUE ESPECIAL (trampa duplicada) contra Spiderman (bloqueado parcialmente por tu defensa) causando 12 de daño.
+
+--------------------------------------------------------
+ Nivel: 1 | Rango: Bronce | Puntaje: 0 | Tiempo: 00:00
+--------------------------------------------------------
+ HÉROE  : Spiderman [######------] 56/110 HP
+          Fuerza: 14 | Vel: 45 | Suerte: 20%
+ ENEMIGO: Venom [#-----------] 8/97 HP
+          Tipo: Villano | Fuerza: 12 | Vel: 22
+--------------------------------------------------------
+ Acciones de combate:
+  1. Golpe básico
+  2. Golpe potenciado (x2 daño, 75%+ precisión)
+  3. Defender (reduce 50% próximo daño)
+  4. Esquivar (aumenta probabilidad de evadir el próximo ataque)
+  5. Ataque Especial [LISTO]
+  6. Curación básica (+15 HP)
+  7. Usar Habilidad (Curación:2 | Fuerza:1 | Suerte:1)
+  8. Guardar y pausar partida
+  9. Retirarse y registrar récord actual
+Elige tu acción (1-9): 
+[Guardado exitoso] Tu progreso, mejoras y tiempo (00:00) se guardaron localmente.
+
+--------------------------------------------------------
+                      MENÚ PRINCIPAL                    
+--------------------------------------------------------
+ 1. Iniciar nueva partida (Niveles Infinitos)
+ 2. Continuar partida guardada [Disponible]
+ 3. Ver Top de récords locales
+ 4. Buscar récords por jugador
+ 5. Ver guía de rangos y habilidades
+ 6. Salir
+--------------------------------------------------------
+Selecciona una opción (1-6): 
+[Partida cargada con éxito]
+ Jugador: Juan Jose | Héroe: Spiderman | Nivel: 1 | Rango: Bronce | Tiempo acumulado: 00:00
+
+========================================================
+  NIVEL 1 - ENEMIGO ENCONTRADO: Venom
+========================================================
+
+--------------------------------------------------------
+ Nivel: 1 | Rango: Bronce | Puntaje: 0 | Tiempo: 00:00
+--------------------------------------------------------
+ HÉROE  : Spiderman [######------] 56/110 HP
+          Fuerza: 14 | Vel: 45 | Suerte: 20%
+ ENEMIGO: Venom [############] 97/97 HP
+          Tipo: Villano | Fuerza: 12 | Vel: 22
+--------------------------------------------------------
+ Acciones de combate:
+  1. Golpe básico
+  2. Golpe potenciado (x2 daño, 75%+ precisión)
+  3. Defender (reduce 50% próximo daño)
+  4. Esquivar (aumenta probabilidad de evadir el próximo ataque)
+  5. Ataque Especial [LISTO]
+  6. Curación básica (+15 HP)
+  7. Usar Habilidad (Curación:2 | Fuerza:1 | Suerte:1)
+  8. Guardar y pausar partida
+  9. Retirarse y registrar récord actual
+Elige tu acción (1-9): 
+Decidiste retirarte de la batalla actual.
+
+========================================================
+               RESUMEN FINAL DE LA PARTIDA              
+========================================================
+ Jugador            : Juan Jose
+ Superhéroe         : Spiderman
+ Nivel alcanzado    : 1
+ Rango obtenido     : Bronce
+ Próximo rango      : Plata (Nivel 3)
+ Enemigos vencidos  : 0
+ Mejoras aplicadas  : 0
+ Tiempo de partida  : 00:00
+ Puntaje total      : 0 pts
+========================================================
+>> Récord local guardado para Juan Jose con 0 pts.
+
+--------------------------------------------------------
+                      MENÚ PRINCIPAL                    
+--------------------------------------------------------
+ 1. Iniciar nueva partida (Niveles Infinitos)
+ 2. Continuar partida guardada [Sin guardado]
+ 3. Ver Top de récords locales
+ 4. Buscar récords por jugador
+ 5. Ver guía de rangos y habilidades
+ 6. Salir
+--------------------------------------------------------
+Selecciona una opción (1-6): 
+========================================================
+                TOP DE RÉCORDS LOCALES                  
+========================================================
+ #   Jugador          Héroe         Nv.   Rango     Puntos  Tiempo  
+--------------------------------------------------------
+ 1   Juan Jose        Spiderman     6     Oro       1480    05:15   
+ 2   Juan Sebastian   Thor          4     Plata     920     03:30   
+ 3   Cristian Samuel  Iron Man      3     Plata     640     02:45   
+ 4   Juan Jose        Spiderman     1     Bronce    0       00:00   
+========================================================
+
+--------------------------------------------------------
+                      MENÚ PRINCIPAL                    
+--------------------------------------------------------
+ 1. Iniciar nueva partida (Niveles Infinitos)
+ 2. Continuar partida guardada [Sin guardado]
+ 3. Ver Top de récords locales
+ 4. Buscar récords por jugador
+ 5. Ver guía de rangos y habilidades
+ 6. Salir
+--------------------------------------------------------
+Selecciona una opción (1-6): 
+Gracias por jugar Shadows of Justice. ¡Hasta pronto!
