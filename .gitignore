@@ -1,0 +1,16 @@
+# Archivos compilados de Java
+bin/
+out/
+*.class
+*.jar
+
+# Archivos temporales de pruebas y guardado personal
+data/partida_guardada.txt
+data/test_*
+
+# Configuraciones locales de IDE y SO
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
