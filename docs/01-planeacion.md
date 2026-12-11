@@ -45,8 +45,8 @@ Todos los integrantes participan en programación, documentación, pruebas y sus
 | Integrante | Código | Responsabilidades principales |
 | --- | --- | --- |
 | **Juan José Guevara Quintero** | `0192792` | Coordinación general, estructura multicapa (`app/Main.java`), lógica de negocio principal (`service/JuegoService.java`), generación progresiva de niveles infinitos, rangos y mejoras, documentación de Planeación y Diseño. |
-| **Juan Sebastián de León Duarte** | `0192791` | Levantamiento de requisitos y análisis, diseño de jerarquía POO (`model/Personaje.java`, `Superheroe.java`, `Villano.java`, `Rango.java`, `Habilidad.java`), lógica de combate con contexto y azar (`service/CombateService.java`), elaboración del diagrama UML. |
-| **Cristian Samuel Garcia Pineda** | `0192784` | Persistencia local en archivos (`repository/PartidaRepository.java`, `RecordRepository.java`), modelos `Partida.java`, `RegistroRecord.java` y `DatosInvalidosException.java`, interfaz y validaciones de consola (`view/ConsolaView.java`), ejecución de pruebas y retrospectiva. |
+| **Cristian Samuel Garcia Pineda** | `0192784` | Levantamiento de requisitos y análisis, diseño de jerarquía POO (`model/Personaje.java`, `Superheroe.java`, `Villano.java`, `Rango.java`, `Habilidad.java`), lógica de combate con contexto y azar (`service/CombateService.java`), elaboración del diagrama UML. |
+| **Juan Sebastián de León Duarte** | `0192791` | Persistencia local en archivos (`repository/PartidaRepository.java`, `RecordRepository.java`), modelos `Partida.java`, `RegistroRecord.java` y `DatosInvalidosException.java`, interfaz y validaciones de consola (`view/ConsolaView.java`), ejecución de pruebas y retrospectiva. |
 
 ## 7. Cronograma de trabajo (10 días: 30 nov – 9 dic 2026)
 
